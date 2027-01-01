@@ -2,9 +2,9 @@
 
 ## About Me
 
-Engineering Director specializing in SRE & Infrastructure for Data Engineering. I build reliable data platforms at scale, lead high-performing teams, and optimize cloud costs. Former Databricks Solutions Architect. Open source contributor.
+Engineering Leader specializing in Data Engineering & SWE. I build reliable data platforms at scale, lead high-performing teams, and optimize cloud costs. Former Databricks Solutions Architect. Open source contributor.
 
-- Currently leading SRE & Infrastructure for Data Analytics at Techcombank
+- Currently leading Software Engineering
 - Based in Ha Noi, Viet Nam
 - [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dustin-smith-info)
 - [![Website](https://img.shields.io/badge/Website-dustinsmith.info-FF5722?style=flat&logo=safari&logoColor=white)](https://www.dustinsmith.info)
